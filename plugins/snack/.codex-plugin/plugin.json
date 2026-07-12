@@ -1,0 +1,8 @@
+{
+  "name": "snack",
+  "version": "0.1.0",
+  "description": "Build, run, and publish multiplayer web games on Snack.Game",
+  "interface": {
+    "displayName": "Snack"
+  }
+}

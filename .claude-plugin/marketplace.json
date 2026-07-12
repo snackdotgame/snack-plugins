@@ -1,0 +1,16 @@
+{
+  "name": "snack-game",
+  "description": "Official Snack.Game plugins: build, run, and publish multiplayer web games",
+  "owner": {
+    "name": "Snack.Game",
+    "url": "https://snack.game"
+  },
+  "plugins": [
+    {
+      "name": "snack",
+      "source": "./plugins/snack",
+      "description": "Build, run, and publish multiplayer web games on Snack.Game",
+      "version": "0.1.0"
+    }
+  ]
+}

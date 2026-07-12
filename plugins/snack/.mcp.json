@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "snack": {
+      "command": "npx",
+      "args": ["-y", "@snack-game/cli", "mcp"]
+    }
+  }
+}

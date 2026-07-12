@@ -1,0 +1,13 @@
+{
+  "name": "snack",
+  "version": "0.1.0",
+  "description": "Build, run, and publish multiplayer web games on Snack.Game",
+  "author": { "name": "Snack.Game", "url": "https://snack.game" },
+  "homepage": "https://snack.game",
+  "mcpServers": {
+    "snack": {
+      "command": "npx",
+      "args": ["-y", "@snack-game/cli", "mcp"]
+    }
+  }
+}
