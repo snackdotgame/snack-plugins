@@ -21,6 +21,19 @@ codex plugin marketplace add snackdotgame/snack-plugins
 codex plugin add snack
 ```
 
+## Claude desktop app
+
+Download `snack.mcpb` from the [latest release](https://github.com/snackdotgame/snack-plugins/releases/latest)
+and double-click it (or Claude Desktop → Settings → Extensions → Install
+Extension…). Requires Node.js on your machine.
+
+Manual alternative — add to `claude_desktop_config.json` (Settings →
+Developer → Edit Config):
+
+```json
+{ "mcpServers": { "snack": { "command": "npx", "args": ["-y", "@snack-game/cli", "mcp"] } } }
+```
+
 ## Just the MCP server
 
 Snack projects scaffolded with `npx @snack-game/cli new` are pre-wired

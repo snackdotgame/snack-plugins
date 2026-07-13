@@ -1,0 +1,17 @@
+{
+  "manifest_version": "0.2",
+  "name": "snack",
+  "display_name": "Snack",
+  "version": "0.1.0",
+  "description": "Build, run, and publish multiplayer web games on Snack.Game",
+  "author": { "name": "Snack.Game", "url": "https://snack.game" },
+  "homepage": "https://snack.game",
+  "server": {
+    "type": "node",
+    "entry_point": "server/index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/server/index.js"]
+    }
+  }
+}
